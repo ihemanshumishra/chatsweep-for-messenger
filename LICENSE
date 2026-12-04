@@ -1,0 +1,62 @@
+ChatSweep Proprietary & Restricted-Distribution License
+=========================================================
+
+Copyright (c) 2026 ihemanshumishra. All Rights Reserved.
+
+This software and all accompanying files ("Software") are licensed, not sold,
+under the terms of the ChatSweep Proprietary & Restricted-Distribution License
+("License"). By downloading, installing, copying, accessing, or using any part
+of this Software, you agree to be bound by the terms below.
+
+1. COPYRIGHT OWNERSHIP
+----------------------
+All source code, user interface designs, visual assets, stylesheets, scripts,
+icons, branding, and documentation contained within this repository ("ChatSweep
+for Messenger") are the exclusive intellectual property of ihemanshumishra
+("Copyright Holder"), with All Rights Reserved worldwide. No ownership rights
+or implied open-source grants (including MIT, GPL, or Apache permissions) are
+transferred under this License.
+
+2. PERMITTED END-USER LICENSE (PERSONAL USE ONLY)
+-------------------------------------------------
+Individual end-users are granted a limited, non-exclusive, non-transferable,
+non-sublicensable, and revocable license to download, install via Chrome's
+local developer mode, and execute this Software locally in their personal web
+browser strictly for personal, non-commercial use.
+
+3. STRICT PROHIBITION ON UNAUTHORIZED REDISTRIBUTION & COMMERCIAL USE
+---------------------------------------------------------------------
+Without first obtaining an explicit, signed Commercial or Distribution License
+from the Copyright Holder, you may NOT:
+  a) Copy, mirror, republish, repackage, or redistribute this Software or any
+     portion thereof, in original or modified form;
+  b) Upload, publish, or submit this Software or any derivative to the Chrome
+     Web Store, Edge Add-ons, Firefox Add-ons, or any third-party extension
+     marketplace, software directory, or download portal;
+  c) Rebrand, white-label, remove or alter copyright notices, sublicense, sell,
+     rent, monetize, or bundle this Software for commercial or organizational
+     use; or
+  d) Create, distribute, or host derivative works based upon this Software.
+
+4. MANDATORY LICENSE RENEWAL & EXPIRATION CLAUSE
+------------------------------------------------
+Any Commercial, Redistribution, or Derivative-Use License granted in writing by
+the Copyright Holder is valid strictly for its specified fixed term and MUST be
+actively renewed with the Copyright Holder prior to its expiration date.
+
+Continuing to host, publish, distribute, monetize, or operate any modified,
+redistributed, or commercial version of this Software after license expiration,
+or without active written authorization from the Copyright Holder, immediately
+terminates all rights and constitutes willful copyright infringement. Violations
+subject the infringing party to DMCA takedown notices, immediate Chrome Web
+Store / repository / marketplace removal, injunctive relief, and all available
+civil and statutory legal remedies.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+---------------------------------------------------
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR COMPATIBILITY WITH ANY
+THIRD-PARTY PLATFORM UPDATES. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+FOR ANY CLAIM, DAMAGES, ACCOUNT ACTIONS, DATA LOSS, OR OTHER LIABILITY ARISING
+FROM THE USE OR INABILITY TO USE THIS SOFTWARE.
